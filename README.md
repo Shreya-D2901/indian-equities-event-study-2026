@@ -1,5 +1,5 @@
 # indian-equities-event-study-2026
-Excel event study of Indian stocks around 2026 war and oil-shock events using Excel
+Google Sheets event study of Indian stocks around 2026 war and oil-shock events using Excel
 # Event Study: 2026 War & Oil Shock Impact on Indian Equities
 
 An Excel analysis of how ONGC, HAL, TCS, BPCL and GOLDBEES reacted to
